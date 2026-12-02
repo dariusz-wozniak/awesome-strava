@@ -133,6 +133,7 @@ A curated list of awesome Strava tools & resources.
 * [Mythic Maps](https://mythicmaps.ai/) - Artistic maps
 * [Negative Split for Strava](https://chromewebstore.google.com/detail/negative-split-for-strava/gdipnmonkngbpclbjcpnopenpckfcgbn) - Free Chrome extension with local, runner-first analytics on Strava pages. No API, no login, nothing leaves the browser.
 * [Open Health Sync](https://github.com/soma-intelligence/open-health-sync) - Self-hosted, open-source server that pulls your Strava activities into Postgres next to Apple Health, Oura, WHOOP and other sources, with a REST API and CSV export
+* [PioVelo calculators](https://piovelo.com/) - Free, no-login cycling calculators: GPX elevation profile and route difficulty, climb time, FTP zones, gear ratios, tire pressure, spoke and chain length (EN, CS, SK)
 * [Roast My Strava](https://roastmystrava.com/) - AI roasts of your profile, activities and training weeks, plus funny activity title ideas
 * [Sauce for Strava](https://www.sauce.llc/) - Browser extension to enhance Strava page
 * [Segment Explorer](https://www.doogal.co.uk/SegmentExplorer) - As the name says :)
