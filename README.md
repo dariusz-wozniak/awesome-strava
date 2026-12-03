@@ -64,6 +64,7 @@ A curated list of awesome Strava tools & resources.
 ## 🟦 Gamification (tiles, routes, etc.)
 
 * [CityStrides](https://citystrides.com/) - Streets
+* [Cyclonauts](https://cyclonauts.net/) - Streets, areas, cyclepaths
 * [myCols](https://mycols.app/en) - Cycling climbs, hills or cols
 * [RideEveryTile](https://rideeverytile.com/) - Tiles
 * [Scouff](https://scouff.com/) - Tiles
