@@ -126,6 +126,7 @@ A curated list of awesome Strava tools & resources.
 * [git-sweaty](https://github.com/aspain/git-sweaty) - GitHub contribution-style activity heatmap dashboard
 * [Heatmapster](https://heatmapster.com/?ref=awesome-strava) - Free heatmap poster maker: all your activities (or a single race) on one map, as a print-ready 300 DPI PDF
 * [Hopover](https://hopover.me/) - Strava leaderboards with friends (previously Strasync)
+* [How It Went](https://howitwent.app/?utm_campaign=awesome-strava) - Turn Strava activities, with your photos and clips, into a 3D route video, one ride or a whole trip, made on your phone or Mac (iOS, Android, Mac; free with paid extras)
 * [INTVL](https://www.intvl.com.au/) - Capture territories by runs
 * [KOM Club](https://www.kom.club/) - Hidden Strava challenges
 * [Login receipts](https://ngenart.com/strava/login-receipts) - Visualize your activities as receipts
