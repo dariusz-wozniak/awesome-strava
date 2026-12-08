@@ -130,6 +130,7 @@ A curated list of awesome Strava tools & resources.
 * [KOM Club](https://www.kom.club/) - Hidden Strava challenges
 * [Login receipts](https://ngenart.com/strava/login-receipts) - Visualize your activities as receipts
 * [Kreuzungen.World](https://kreuzungen.world/) - Visualizes waterways (rivers, streams, canals) crossed during outdoor activities
+* [Lappr](https://lappr.app/?ref=ghlists&utm_source=ghlists) - Counts pool laps from an iPhone or iPad camera and can send the swim to Strava.
 * [Mythic Maps](https://mythicmaps.ai/) - Artistic maps
 * [Negative Split for Strava](https://chromewebstore.google.com/detail/negative-split-for-strava/gdipnmonkngbpclbjcpnopenpckfcgbn) - Free Chrome extension with local, runner-first analytics on Strava pages. No API, no login, nothing leaves the browser.
 * [Open Health Sync](https://github.com/soma-intelligence/open-health-sync) - Self-hosted, open-source server that pulls your Strava activities into Postgres next to Apple Health, Oura, WHOOP and other sources, with a REST API and CSV export
