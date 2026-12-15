@@ -99,6 +99,7 @@ A curated list of awesome Strava tools & resources.
 ## 🤖 Automation
 * [ActivityFix](https://www.activityfix.com/)
 * [Strautomator](https://strautomator.com/home)
+* [Gymfuse](https://gymfuse.app/) - Desktop app that auto-syncs gym equipment (treadmills, bikes, rowers) via Bluetooth/ANT+ to Strava, Garmin Connect, Zwift, and Apple Health
 
 ## 🌤️ Weather-related tools
 
