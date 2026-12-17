@@ -89,6 +89,7 @@ A curated list of awesome Strava tools & resources.
 * [80/20 training](https://8020training.app/) - Intensity ratios
 * [Final Surge](https://www.finalsurge.com/) - Training plans, calendars
 * [FormBeat](https://www.formbeat.com/) - AI-powered cycling analysis
+* [Grimpa](https://www.grimpa.cc/) - 3D pixel-art indoor cycling app on real OpenStreetMap roads (Free Roam, GPX import, ERG workouts) with automatic Strava ride upload
 * [Intervals.icu](https://intervals.icu/) - Basic and advanced analytics and planning tool
 * [Riduck](https://riduck.com) - Cycling stats
 * [TrainerRoad](https://www.trainerroad.com/) - Workout automatic suggestions
