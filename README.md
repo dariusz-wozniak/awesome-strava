@@ -123,6 +123,7 @@ A curated list of awesome Strava tools & resources.
 * [Current Challenges](https://currentchallenges.com/) - Hidden Strava challenges with exact dates, goals, prizes and the countries where each prize is open; a page for every challenge and email alerts. Free, no login.
 * [Effortly](https://effortly.run/) - Logs music during runs
 * [geerly](https://www.geerly.com/) - Sync with parkrun results, get price alerts for your gear
+* [Get the KOM](https://race.vfworks.com/en/strava-kom) - Load a GPX or FIT of the segment you want, set a target time, get a Zwift workout with the watts for every ramp. Free, runs in the browser
 * [git-sweaty](https://github.com/aspain/git-sweaty) - GitHub contribution-style activity heatmap dashboard
 * [Heatmapster](https://heatmapster.com/?ref=awesome-strava) - Free heatmap poster maker: all your activities (or a single race) on one map, as a print-ready 300 DPI PDF
 * [Hopover](https://hopover.me/) - Strava leaderboards with friends (previously Strasync)
