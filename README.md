@@ -98,6 +98,7 @@ A curated list of awesome Strava tools & resources.
 
 ## 🤖 Automation
 * [ActivityFix](https://www.activityfix.com/)
+* [Solaro HeatBot](https://heatbot.pietrosolaro.com/) - Free rules for new activities, plus dew point, WBGT and heat-adjusted pace
 * [Strautomator](https://strautomator.com/home)
 
 ## 🌤️ Weather-related tools
