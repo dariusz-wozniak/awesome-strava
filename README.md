@@ -33,6 +33,7 @@ A curated list of awesome Strava tools & resources.
 
 * [BikeCompanion](https://bikecompanion.app/) - Cycling GPS app and route planner, with navigation, offline maps, and ride tracking
 * [bikerouter](https://bikerouter.de/) - Cycling route planner
+* [Biking Network](https://biking.network/gpx-editor/) - Free, no-login bike route planner and GPX/TCX/FIT editor with ready loops by distance, surface and bike path maps, and a 3D flyover
 * [CubeTrek](https://github.com/r-follador/CubeTrek) - Topographic maps
 * [Draw My Loop](https://drawmyloop.com/en/studio) - GPS art generator for drawing running and cycling routes, snapping shapes to real roads, and exporting GPX files for Strava, Garmin, and Komoot
 * [Komoot](https://www.komoot.com/) ⭐ - Cycling/hike route planner, includes different bicycle types
