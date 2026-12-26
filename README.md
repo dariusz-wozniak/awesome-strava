@@ -136,6 +136,7 @@ A curated list of awesome Strava tools & resources.
 * [Roast My Strava](https://roastmystrava.com/) - AI roasts of your profile, activities and training weeks, plus funny activity title ideas
 * [Sauce for Strava](https://www.sauce.llc/) - Browser extension to enhance Strava page
 * [Segment Explorer](https://www.doogal.co.uk/SegmentExplorer) - As the name says :)
+* [Slopie](https://slopie.app/) - Records ski and snowboard days, tells lifts from runs, plays them back on a 3D map of the resort and uploads them to Strava
 * [SmashRun](https://smashrun.com/) - Visualize run data
 * [Spava](https://www.spava.club/) - Discover soundtracks for workouts
 * [Sport Graph](https://graph.rnnr.io/) - GitHub-like activity graph
