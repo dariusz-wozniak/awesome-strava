@@ -119,6 +119,7 @@ A curated list of awesome Strava tools & resources.
 
 ## 🛠️ Misc. tools
 
+* [ChainLog](https://chainlog.app/en) - Free bike maintenance log: tracks wear on each part from your Strava rides, emails you before one is due, and keeps a service history you can share when you sell the bike
 * [Concioconcio](https://concioconcio.cc/) - Transparent overlays of activities
 * [Current Challenges](https://currentchallenges.com/) - Hidden Strava challenges with exact dates, goals, prizes and the countries where each prize is open; a page for every challenge and email alerts. Free, no login.
 * [Effortly](https://effortly.run/) - Logs music during runs
