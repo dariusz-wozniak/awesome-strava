@@ -114,6 +114,7 @@ A curated list of awesome Strava tools & resources.
 * [FitMerge](https://fitmerge.app/) - Free in-browser tool that merges several FIT, GPX or TCX files into one activity; files stay on your device
 * [GOTOES for Strava](https://gotoes.org/strava/) - Various small tools
 * [gpx.studio](https://gpx.studio/) - Online GPX file editor
+* [GPXFIT](https://gpxfit.com/) - Free browser tools to trim, merge, compare and compress GPX tracks and view FIT files; files stay on your device
 * [KADALTO](https://kadalto.com/) - Browser-based FIT, GPX and TCX tools for inspecting, trimming, merging and converting supported ride files, plus same-ride FIT sensor-data transfer
 * [Swimming Watch tools](https://www.swimmingwatchtools.com/) - Editor / viewer for fixing swimming activities
 
