@@ -90,6 +90,7 @@ A curated list of awesome Strava tools & resources.
 * [Final Surge](https://www.finalsurge.com/) - Training plans, calendars
 * [FormBeat](https://www.formbeat.com/) - AI-powered cycling analysis
 * [Intervals.icu](https://intervals.icu/) - Basic and advanced analytics and planning tool
+* [Moku Coach](https://moku.coach/) - AI coach for triathletes, runners and cyclists that reviews Strava workouts and adjusts the week ahead
 * [Riduck](https://riduck.com) - Cycling stats
 * [TrainerRoad](https://www.trainerroad.com/) - Workout automatic suggestions
 * [VeloWorkout](https://veloworkout.com/) - Indoor cycling plans, workout builder, ERG training and analytics, with Strava ride sync
