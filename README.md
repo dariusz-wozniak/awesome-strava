@@ -111,6 +111,7 @@ A curated list of awesome Strava tools & resources.
 * [FileForge](https://beingrealfrank.github.io/fileforge/fit-to-gpx/) - Browser-based FIT file repair (keeps heart rate, power and laps), FIT to GPX and GPX/FIT/TCX merge; files never leave your device (free daily allowance, paid packs)
 * [Fit File Repair Tool](https://www.fitfilerepairtool.info/) - FIT file repairer
 * [FIT file tools](https://www.fitfiletools.com/) - Various tools for FIT files
+* [FitFile.app](https://fitfile.app/?utm_source=awesome_strava) - Browser-local FIT file toolkit to inspect, repair, combine (split & dual-recorded activities), trim, edit, and convert Garmin/Wahoo/Strava `.fit` files to GPX/CSV without uploading; free core tools with optional paid credits for deep/AI repair
 * [FitMerge](https://fitmerge.app/) - Free in-browser tool that merges several FIT, GPX or TCX files into one activity; files stay on your device
 * [GOTOES for Strava](https://gotoes.org/strava/) - Various small tools
 * [gpx.studio](https://gpx.studio/) - Online GPX file editor
