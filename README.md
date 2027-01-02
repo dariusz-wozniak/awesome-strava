@@ -91,6 +91,7 @@ A curated list of awesome Strava tools & resources.
 * [FormBeat](https://www.formbeat.com/) - AI-powered cycling analysis
 * [Intervals.icu](https://intervals.icu/) - Basic and advanced analytics and planning tool
 * [Riduck](https://riduck.com) - Cycling stats
+* [RunWrapped](https://runwrapped.com/) - Local browser analysis of Strava and Garmin FIT, GPX, TCX and export ZIP files, with splits, heart-rate drift and yearly recaps
 * [TrainerRoad](https://www.trainerroad.com/) - Workout automatic suggestions
 * [VeloWorkout](https://veloworkout.com/) - Indoor cycling plans, workout builder, ERG training and analytics, with Strava ride sync
 * [VeloVostra](https://velovostra.com/) - Strava-adaptive training planner that builds base/build/peak plans and reshapes the week ahead from your actual rides
